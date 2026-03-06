@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full bg-gray-900">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StreamIt - Home</title>
+  <script type="module" src="/src/main.ts"></script>
+</head>
+
+<body class="h-full flex flex-col text-white">
+  <app-nav></app-nav>
+
+  <div id="app-content" class="flex-grow">
+    <div class="mx-auto max-w-7xl py-12 px-4 sm:px-6 lg:px-8">
+      <h1 class="text-4xl font-bold tracking-tight text-white sm:text-5xl lg:text-6xl text-center mb-10">
+        Stream the World
+      </h1>
+      <p class="mt-6 text-xl text-gray-300 text-center max-w-2xl mx-auto">
+        Welcome to StreamIt, your premium destination for high-quality radio streaming.
+        Experience persistent playback as you browse.
+      </p>
+      <div class="mt-10 flex justify-center">
+        <a href="/stations.html"
+          class="rounded-md bg-indigo-600 px-3.5 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-indigo-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600">
+          Browse Stations
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <app-player></app-player>
+</body>
+
+</html>
